@@ -1,7 +1,3 @@
-# Thiago H F Lima
+_I've built it, shipped it, and kept it running across every layer of the stack._
 
-I've built it, shipped it, and kept it running across every layer of the stack.
-
----
-
-⏳ **<!--age-->17 years, 8 months<!--/age-->** since the first line
+<p align="right"><sub>⏳ <!--age-->17 years, 8 months<!--/age--> since the first line</sub></p>
